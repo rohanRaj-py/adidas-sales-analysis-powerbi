@@ -90,5 +90,3 @@ The dataset contains the following fields:
 - **Interactive filters (Region & Invoice Date slicers)**
 
 ---
-
-## 📁 Repository Structure
